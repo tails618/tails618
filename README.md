@@ -1,5 +1,5 @@
 ## ✨ Hey! I'm Leah. ✨
-Hi! I'm a student studying astronomy at the University of British Columbia. (Before I came to UBC, I spent a year at the University of Chicago.) I don't write much code at the moment, so my GitHub profile is fairly inactive. You can find me on Bluesky [@leahg.org](https://bsky.app/profile/leahg.org).
+Hi! I'm a student studying astronomy at the University of British Columbia in Vancouver, on the stolen land of the xʷməθkʷəy̓əm (Musqueam), Səl̓ílwətaʔ (Tsleil-Watuth), and Skwxwú7mesh (Squamish) Nations. I don't write much code at the moment, so my GitHub profile is fairly inactive. You can find me on Bluesky [@leahg.org](https://bsky.app/profile/leahg.org).
 
 - I write [*Move Fast, Break Things*](https://ubyssey.ca/opinion/move-fast-break-things/), a column about technology and the politics surrounding it, for UBC's campus newspaper, *The Ubyssey*.
   - I'm also the Deputy Opinion Editor and part of the Systems team; check out [our codebase](https://github.com/ubyssey/ubyssey.ca).
